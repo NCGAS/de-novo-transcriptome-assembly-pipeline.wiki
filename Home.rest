@@ -1,0 +1,27 @@
+=======================================
+Welcome to the IndianaUniversity wiki!
+=======================================
+
+Purpose
+=======================================
+Our purpose here is to help biologists get their work done with as little pain and frustration as possible. There are many, many gotcha's when dealing with large data and utilizing HPC resources. We've found many of these the hard way, and wish to share what wisdom we have gained with our users.
+
+Scripts
+=======================================
+Many of the scripts provided here are things that we have run and found to work pretty well. Always, always always read through any code you find to make sure that it will:
+  1. Do what you want it to do
+  2. Not wipe out important data
+  3. Not have unintended side effects
+  4. Most scripts will require you to make custom changes to get it to work on your files in your directories
+
+Data management
+=======================================
+This is often the hardest part of any large data project. It's relatively easy to generate oodles of data and without some kind of organizing scheme, you might be lost when you need to revisit the project (after reviewers want you to redo chunks of it here and there after months of silence)!
+
+Tips and tricks
+=======================================
+These are things we've gleaned from using the HPC here at IU, getting stuck, looking up stuff on stack exchange, etc.
+
+Best practices
+=======================================
+Many of the exciting fields in genomics today are constantly changing. This section should help you to choose leading software and pipelines to do what you want.
